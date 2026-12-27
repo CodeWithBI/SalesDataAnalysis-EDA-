@@ -1,0 +1,20 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets and local configuration
+.env
+.streamlit/secrets.toml
+
+# Local user database (contains registered users)
+*.db
+*.sqlite3
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/
